@@ -1,0 +1,108 @@
+2026-01-28 19:49:41,384 - INFO - Binance Futures Testnet client initialized
+2026-01-28 19:49:41,384 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 19:49:42,370 - INFO - Order response: {}
+2026-01-28 19:50:00,142 - INFO - Binance Futures Testnet client initialized
+2026-01-28 19:50:00,143 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-01-28 19:50:01,215 - INFO - Order response: {}
+2026-01-28 19:52:56,583 - INFO - Binance Futures Testnet client initialized
+2026-01-28 19:52:56,583 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 19:52:57,646 - INFO - Order response: {}
+2026-01-28 20:07:12,228 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:07:12,228 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 20:07:13,261 - INFO - Order response: {}
+2026-01-28 20:15:21,017 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:15:21,019 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 20:15:22,112 - ERROR - API Error: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-01-28 20:15:22,112 - ERROR - APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-01-28 20:19:17,368 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:19:17,369 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 20:19:18,156 - ERROR - API Error: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-01-28 20:19:18,156 - ERROR - APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-01-28 20:20:44,897 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:20:44,897 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 20:20:45,609 - INFO - Order response: {'orderId': 12014184953, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf2aac5c500410b4ff0e1df', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769611821331}
+2026-01-28 20:22:39,434 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:22:39,434 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-01-28 20:22:40,008 - ERROR - API Error: APIError(code=-4024): Limit price can't be lower than 85134.11.
+2026-01-28 20:22:40,008 - ERROR - APIError(code=-4024): Limit price can't be lower than 85134.11.
+2026-01-28 20:22:47,953 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:22:47,954 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 20:22:48,943 - INFO - Order response: {'orderId': 12014196692, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJddeb91b2dbb93f6c13454f', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769611944673}
+2026-01-28 20:22:57,335 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:22:57,335 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-01-28 20:22:58,140 - ERROR - API Error: APIError(code=-4024): Limit price can't be lower than 85139.53.
+2026-01-28 20:22:58,140 - ERROR - APIError(code=-4024): Limit price can't be lower than 85139.53.
+2026-01-28 20:25:12,045 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:25:12,045 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-01-28 20:25:12,646 - INFO - Order response: {'orderId': 12014219023, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJb8666420e720d75c8cd7de', 'price': '90000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769612088369}
+2026-01-28 20:25:25,123 - INFO - Binance Futures Testnet client initialized
+2026-01-28 20:25:25,123 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 80000.0, 'timeInForce': 'GTC'}
+2026-01-28 20:25:27,385 - INFO - Order response: {'orderId': 12014222257, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ22016810e2619f53a68b78', 'price': '80000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769612103045}
+2026-01-28 21:45:28,555 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-28 21:45:28,555 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-28 21:45:28,558 - INFO -  * Restarting with stat
+2026-01-28 21:45:29,692 - WARNING -  * Debugger is active!
+2026-01-28 21:45:29,706 - INFO -  * Debugger PIN: 661-784-915
+2026-01-28 21:51:57,608 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-28 21:51:57,608 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-28 21:51:57,611 - INFO -  * Restarting with stat
+2026-01-28 21:51:58,765 - WARNING -  * Debugger is active!
+2026-01-28 21:51:58,775 - INFO -  * Debugger PIN: 661-784-915
+2026-01-28 21:54:01,410 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-28 21:54:01,410 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-28 21:54:19,083 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-28 21:54:19,083 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-28 21:54:19,086 - INFO -  * Restarting with stat
+2026-01-28 21:54:20,407 - WARNING -  * Debugger is active!
+2026-01-28 21:54:20,417 - INFO -  * Debugger PIN: 661-784-915
+2026-01-28 21:54:28,546 - INFO - 127.0.0.1 - - [28/Jan/2026 21:54:28] "GET / HTTP/1.1" 200 -
+2026-01-28 21:54:28,669 - INFO - 127.0.0.1 - - [28/Jan/2026 21:54:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-28 21:55:48,741 - INFO - Binance Futures Testnet client initialized
+2026-01-28 21:55:48,755 - INFO - 127.0.0.1 - - [28/Jan/2026 21:55:48] "POST / HTTP/1.1" 200 -
+2026-01-28 21:56:25,842 - INFO - Binance Futures Testnet client initialized
+2026-01-28 21:56:25,843 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 21:56:28,415 - ERROR - API Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-28 21:56:28,429 - INFO - 127.0.0.1 - - [28/Jan/2026 21:56:28] "POST / HTTP/1.1" 200 -
+2026-01-28 21:58:13,213 - INFO -  * Detected change in 'C:\\Users\\varsh\\Downloads\\trading_bot\\ui.py', reloading
+2026-01-28 21:58:13,355 - INFO -  * Restarting with stat
+2026-01-28 21:59:47,692 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-28 21:59:47,693 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-28 21:59:47,695 - INFO -  * Restarting with stat
+2026-01-28 21:59:49,348 - WARNING -  * Debugger is active!
+2026-01-28 21:59:49,361 - INFO -  * Debugger PIN: 661-784-915
+2026-01-28 21:59:59,126 - INFO - 127.0.0.1 - - [28/Jan/2026 21:59:59] "GET / HTTP/1.1" 200 -
+2026-01-28 22:00:09,126 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:00:09,131 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 22:00:10,786 - INFO - Order response: {'orderId': 12014821763, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf0ede7dfbb2fd22cb77888', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769617786505}
+2026-01-28 22:00:10,799 - INFO - 127.0.0.1 - - [28/Jan/2026 22:00:10] "POST / HTTP/1.1" 200 -
+2026-01-28 22:00:50,436 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:00:50,437 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-01-28 22:00:51,318 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:00:51,319 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-01-28 22:00:52,718 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:00:52,718 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-01-28 22:00:53,071 - INFO - Order response: {'orderId': 12014824854, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ2701caa1588c6efb5597ff', 'price': '90000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769617828806}
+2026-01-28 22:00:53,086 - INFO - 127.0.0.1 - - [28/Jan/2026 22:00:53] "POST / HTTP/1.1" 200 -
+2026-01-28 22:00:53,195 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:00:53,196 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-01-28 22:00:53,532 - INFO - Order response: {'orderId': 12014824879, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJb5be06385712eb574a9701', 'price': '90000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769617829273}
+2026-01-28 22:00:53,544 - INFO - 127.0.0.1 - - [28/Jan/2026 22:00:53] "POST / HTTP/1.1" 200 -
+2026-01-28 22:00:54,634 - INFO - Order response: {'orderId': 12014824969, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ78765be4936e3476f1720d', 'price': '90000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769617830374}
+2026-01-28 22:00:54,646 - INFO - 127.0.0.1 - - [28/Jan/2026 22:00:54] "POST / HTTP/1.1" 200 -
+2026-01-28 22:00:55,469 - INFO - Order response: {'orderId': 12014825227, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJb5ea45d3eda2ddadcf7986', 'price': '90000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769617831211}
+2026-01-28 22:00:55,482 - INFO - 127.0.0.1 - - [28/Jan/2026 22:00:55] "POST / HTTP/1.1" 200 -
+2026-01-28 22:01:37,121 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:01:37,122 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 22:01:38,781 - INFO - Order response: {'orderId': 12014828870, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf3f974e57933d995bf805e', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769617874513}
+2026-01-28 22:01:38,794 - INFO - 127.0.0.1 - - [28/Jan/2026 22:01:38] "POST / HTTP/1.1" 200 -
+2026-01-28 22:16:42,540 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:16:42,541 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 22:16:44,104 - INFO - Order response: {'orderId': 12014916632, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ2ad4f79004ca268e595133', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769618779841}
+2026-01-28 22:21:04,327 - INFO - Binance Futures Testnet client initialized
+2026-01-28 22:21:04,328 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-28 22:21:05,687 - INFO - Order response: {'orderId': 12014940584, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ8f5a38801448f00b5f7cd', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769619041414}
